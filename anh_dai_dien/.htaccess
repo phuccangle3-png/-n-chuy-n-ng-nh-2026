@@ -1,0 +1,5 @@
+# Ảnh đại diện người dùng. Không liệt kê thư mục, không cho chạy mã PHP.
+Options -Indexes
+<FilesMatch "\.(php|phtml|phar)$">
+  Require all denied
+</FilesMatch>

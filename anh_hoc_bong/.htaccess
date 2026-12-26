@@ -1,0 +1,5 @@
+# Ảnh công khai do quản trị đăng. Không liệt kê thư mục, không cho chạy mã PHP.
+Options -Indexes
+<FilesMatch "\.(php|phtml|phar)$">
+  Require all denied
+</FilesMatch>
